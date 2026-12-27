@@ -32,7 +32,7 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ECHOES-OF-TOMORROW-Build-017-Android
-          path: build/ECHOES_OF_TOMORROW_017.apk
+          name: ECHOES-OF-TOMORROW-Build-018-Android
+          path: build/ECHOES_OF_TOMORROW_018.apk
           if-no-files-found: error
           retention-days: 14
