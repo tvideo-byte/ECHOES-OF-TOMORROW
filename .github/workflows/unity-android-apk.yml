@@ -1,0 +1,35 @@
+name: Unity Android APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - build-016-unity-foundation
+
+jobs:
+  build:
+    name: Build Android APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build Unity project
+        uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        with:
+          targetPlatform: Android
+          androidAppBundle: false
+          buildsPath: build
+          buildName: EchoesOfTomorrow
+          versioning: Semantic
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ECHOES-OF-TOMORROW-Android-APK
+          path: build/**/*.apk
+          if-no-files-found: error
+          retention-days: 14
