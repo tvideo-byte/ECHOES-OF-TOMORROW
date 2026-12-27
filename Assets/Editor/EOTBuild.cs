@@ -25,7 +25,7 @@ public static class EOTBuild
             PlayerSettings.companyName = "EOT Studio";
             PlayerSettings.productName = "ECHOES OF TOMORROW";
             PlayerSettings.applicationIdentifier = "com.eotstudio.echoesoftomorrow";
-            PlayerSettings.bundleVersion = "0.17.0";
+            PlayerSettings.bundleVersion = "0.18.0";
             PlayerSettings.defaultInterfaceOrientation = UIOrientation.LandscapeLeft;
             PlayerSettings.SetScriptingBackend(BuildTargetGroup.Android, ScriptingImplementation.IL2CPP);
             PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARM64;
@@ -37,7 +37,7 @@ public static class EOTBuild
             BuildPlayerOptions options = new BuildPlayerOptions
             {
                 scenes = new[] { "Assets/Scenes/SilentCapital.unity" },
-                locationPathName = "build/ECHOES_OF_TOMORROW_017.apk",
+                locationPathName = "build/ECHOES_OF_TOMORROW_018.apk",
                 target = BuildTarget.Android,
                 options = BuildOptions.None
             };
